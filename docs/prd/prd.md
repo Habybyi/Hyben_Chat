@@ -19,9 +19,7 @@ Vytvoriť bezpečnú webovú aplikáciu, ktorá bude obsahovať posielanie sprá
 
 ---
 
-
 ## 3. Users
-
 
 | Users | Permissions |
 |-------|-------------|
