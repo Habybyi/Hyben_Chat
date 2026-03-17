@@ -11,7 +11,7 @@
 
 Tymto projektom sa chcem získať nové skúsenosti s prácou v SQL DB, Node.JS a všetobecne komunikačných technológii 
 
-===
+---
 
 ## 2. Cieľ
 
